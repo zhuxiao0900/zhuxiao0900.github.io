@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yibo Yin — Mobile Health &amp; Human–AI Interaction</title>
+<meta name="description" content="Yibo (Peter) Yin is an Informatics undergraduate at the University of Washington. Explore Bodyshape, KidsTeam UW, usability studies, and interactive statistical experiments.">
+<meta property="og:title" content="Yibo Yin — Research &amp; Projects">
+<meta property="og:description" content="Mobile health, human–AI interaction and data science at the University of Washington.">
+<link rel="canonical" href="https://zhuxiao0900.github.io/">
+<meta property="og:url" content="https://zhuxiao0900.github.io/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/ttf" href="DM-Bold.ttf" crossorigin>
+<link rel="preload" as="font" type="font/ttf" href="DM-Regular.ttf" crossorigin>
+<link rel="stylesheet" href="style.css?v=3d790d09f9">
+<script defer src="wave.js"></script><script defer src="projects.js?v=cd9cf53ecb"></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.3" width="20" height="15.4" rx="3"/><path d="m3 6 7.6 5.8a2.35 2.35 0 0 0 2.8 0L21 6"/></symbol>
+ <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7C5.63.7.5 5.87.5 12.27c0 5.08 3.29 9.43 7.86 10.96.58.1.79-.25.79-.56l-.02-2.19c-3.2.7-3.87-1.37-3.87-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.11-.75.41-1.26.74-1.55-2.56-.29-5.25-1.29-5.25-5.73 0-1.27.45-2.3 1.19-3.1-.12-.3-.51-1.47.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.05.74.8 1.19 1.83 1.19 3.1 0 4.45-2.71 5.43-5.28 5.72.42.36.78 1.06.78 2.15l-.01 3.22c0 .31.2.67.8.55 4.57-1.53 7.85-5.88 7.85-10.95C23.5 5.87 18.36.7 12 .7Z"/></symbol>
+ <symbol id="linked" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M4 2h16q2 0 2 2v16q0 2-2 2H4q-2 0-2-2V4q0-2 2-2m1.2 7.6h2.9V19H5.2V9.6Zm1.45-4.7a1.71 1.71 0 1 0 0 3.42 1.71 1.71 0 0 0 0-3.42Zm3.5 4.7V19h2.9v-4.66c0-1.25.23-2.49 1.84-2.49 1.6 0 1.6 1.45 1.6 2.57V19h2.9v-5.16c0-2.53-.54-4.48-3.5-4.48-1.42 0-2.37.78-2.79 1.51h-.04V9.6Z"/></symbol>
+ <symbol id="paper" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9ZM13 2v7h7M8 13h8m-8 4h5"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</svg>
+<a href="#work" class="skip">Skip to work</a>
+<header class="frame">
+ <a class="brand" href="#top" aria-label="Yibo Yin, home"><img width="49" height="35" src="mark.svg" alt=""></a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a class="cv" href="Yibo-Yin-CV.pdf?v=99d12fc972" target="_blank" rel="noopener" aria-label="View CV (PDF)"><svg class="icon"><use href="#paper"/></svg>View CV</a></nav>
+</header>
+<main>
+<section class="intro frame" aria-labelledby="title">
+ <div class="intro-copy">
+  <p class="kicker"><span></span>Undergraduate researcher</p>
+  <h1 id="title">Yibo Yin<span>.</span></h1>
+  <p class="lead">I study Informatics at the <strong>University of Washington</strong>. I build mobile health tools and explore how people make sense of AI.</p>
+  <div class="social">
+    <a href="mailto:yyin8@uw.edu"><svg class="icon"><use href="#mail"/></svg>Email</a>
+    <a href="https://github.com/zhuxiao0900" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/yibo-yin-66b1a5410/"><svg class="icon"><use href="#linked"/></svg>LinkedIn</a>
+  </div>
+ </div>
+ <div class="signal">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <button id="motion" aria-label="Pause wave" title="Pause wave" hidden><svg class="icon" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="2.8"/><path d="M7 5v14l12-7Z" stroke="none" fill="currentColor"/></svg></button>
+ </div>
+</section>
+<section id="work" class="frame block">
+ <div class="section-header">
+  <h2>Selected work</h2>
+  <div class="filters" role="group" aria-label="Filter projects">
+   <button data-filter="all" aria-pressed="true">All</button>
+   <button data-filter="research" aria-pressed="false">Research</button>
+   <button data-filter="engineering" aria-pressed="false">Engineering</button>
+   <button data-filter="data" aria-pressed="false">Data science</button>
+  </div>
+ </div>
+ <div class="project-grid">
+  <div class="project with-repo" data-groups="engineering data">
+   <div class="cover blue"><img src="studies.webp" alt="Illustration of a phone camera framing a salmon and rice bowl" width="1122" height="1402"></div>
+   <div class="meta">Mobile health <b></b> Independent project</div>
+   <h3><a class="project-open" href="#bodyshape">Bodyshape</a><a class="repo-short" href="https://github.com/zhuxiao0900/bodyshape" aria-label="Bodyshape on GitHub" rel="noopener noreferrer" target="_blank"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a><svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></h3>
+   <p>Logging meals from a photo and deciding when the AI should leave an estimate blank.</p>
+  </div>
+  <a class="project" href="#kidsteam" data-groups="research">
+   <div class="cover yellow"><img src="studies.webp" alt="A playful paper robot representing co-design with children" width="1122" height="1402"></div>
+   <div class="meta">Human–AI interaction <b></b> UW research</div>
+   <h3>KidsTeam UW<svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></h3>
+   <p>Observing what children ask conversational AI and what they do with its answers.</p>
+  </a>
+  <a class="project" href="#kmeans" data-groups="data research">
+   <div class="cover lavender"><svg id="cluster-art" viewBox="0 0 620 375" role="img" aria-label="Illustration of two clusters of simulated points"></svg></div>
+   <div class="meta">Statistical computing <b></b> R</div>
+   <h3>K-means stability<svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></h3>
+   <p>Testing whether a change in cluster labels means that the groups actually changed.</p>
+  </a>
+  <a class="project" href="#grocery-hunt" data-groups="research">
+   <div class="cover green"><img src="grocery.webp" width="1536" height="1024" loading="lazy" alt="Illustrative basket of fresh Asian groceries"></div>
+   <div class="meta">Usability testing <b></b> Figma</div>
+   <h3>Grocery Hunt<svg class="icon plus" aria-hidden="true"><use href="#plus"/></svg></h3>
+   <p>How five usability sessions changed the way students could search for familiar ingredients.</p>
+  </a>
+ </div>
+ <div id="other">
+  <h3 class="other-title">More projects</h3>
+  <div class="row with-repo" data-groups="engineering data"><svg class="icon" viewBox="0 0 24 24"><path d="M5 3v18l3.5-2 3.5 2 3.5-2 3.5 2V3L15.5 5 12 3 8.5 5Z M9 10h6m-6 4h4"/></svg><h4><a class="project-open" href="#huimin">Huimin Ledger</a></h4><span>Checking AI-extracted receipts before they reach a spreadsheet</span><a class="repo-short" href="https://github.com/zhuxiao0900/huimin-ledger" aria-label="Huimin Ledger on GitHub" rel="noopener noreferrer" target="_blank"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a><svg class="icon plus"><use href="#plus"/></svg></div>
+  <div class="row with-repo" data-groups="research data"><svg class="icon"><use href="#pin"/></svg><h4><a class="project-open" href="#dubfinder">DubFinder</a></h4><span>Collecting visual landmarks for indoor navigation at UW</span><a class="repo-short" href="https://github.com/kai-b-wang/DubFinder" aria-label="DubFinder on GitHub" rel="noopener noreferrer" target="_blank"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Team repo</a><svg class="icon plus"><use href="#plus"/></svg></div>
+  <a href="#toolpath" class="row" data-groups="engineering"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8 9v11"/></svg><h4>Toolpath</h4><span>Keeping community posts intact when a network request fails</span><svg class="icon plus"><use href="#plus"/></svg></a>
+ </div>
+</section>
+<section class="frame block about" id="about">
+ <div><h2>About me</h2><p class="location"><svg class="icon"><use href="#pin"/></svg>Seattle, Washington</p></div>
+ <div class="bio">
+  <p>I’m Yibo, and I also go by Peter. I’m working toward a B.S. in Informatics with the Data Science option at the University of Washington. I expect to graduate in June 2027.</p>
+  <p>While building Bodyshape, I kept coming back to one question. If a phone can recognize the food on a plate but can’t tell how much is there, what should it show you?</p>
+  <p>That’s what draws me to ubiquitous computing. I’d like to build mobile sensing tools, test their estimates against reference measurements, and watch how people use the results in everyday decisions.</p>
+  <div class="bio-links"><a href="Yibo-Yin-CV.pdf?v=99d12fc972" target="_blank" rel="noopener"><svg class="icon"><use href="#paper"/></svg>Research CV (PDF)</a></div>
+ </div>
+</section>
+</main>
+<footer class="frame block"><span>Yibo Yin</span><div class="social"><a href="mailto:yyin8@uw.edu"><svg class="icon"><use href="#mail"/></svg>yyin8@uw.edu</a><a href="https://github.com/zhuxiao0900" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a><a href="https://www.linkedin.com/in/yibo-yin-66b1a5410/" rel="noopener" target="_blank"><svg class="icon"><use href="#linked"/></svg>LinkedIn</a></div></footer>
+<dialog id="article" aria-labelledby="article-title">
+ <div class="tools"><button id="close" aria-label="Close project" autofocus><svg class="icon"><use href="#cross"/></svg></button></div>
+ <article id="story"></article>
+</dialog>
+<noscript><p class="frame">The <a href="Yibo-Yin-CV.pdf?v=99d12fc972">PDF résumé</a> includes project details. Enable JavaScript to open interactive case studies.</p></noscript>
+</body></html>
